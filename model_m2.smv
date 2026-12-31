@@ -1,0 +1,28 @@
+-- Finite-state abstraction of Equations (2)-(3), m = 2 zones (Section 3.5).
+-- Regions: L (< thL), EL (= thL), B (inside), EU (= thU), U (> thU).
+MODULE main
+VAR
+  rain : boolean;
+  q1 : {L, EL, B, EU, U};
+  q2 : {L, EL, B, EU, U};
+  u1 : boolean;
+  u2 : boolean;
+DEFINE
+  p := u1 | u2;
+ASSIGN
+  init(u1) := case rain : FALSE; q1 = L : TRUE; q1 = U : FALSE; TRUE : FALSE; esac;
+  next(u1) := case next(rain) : FALSE; next(q1) = L : TRUE; next(q1) = U : FALSE; TRUE : u1; esac;
+  init(u2) := case rain : FALSE; q2 = L : TRUE; q2 = U : FALSE; TRUE : FALSE; esac;
+  next(u2) := case next(rain) : FALSE; next(q2) = L : TRUE; next(q2) = U : FALSE; TRUE : u2; esac;
+-- P1 rain override
+CTLSPEC AG (rain -> (!u1 & !u2 & !p))
+-- P2 lower threshold
+CTLSPEC AG (((!rain & q1 = L) -> u1) & ((!rain & q2 = L) -> u2))
+-- P3 upper threshold
+CTLSPEC AG (((!rain & q1 = U) -> !u1) & ((!rain & q2 = U) -> !u2))
+-- P4 hold inside the band
+CTLSPEC AG (((u1 -> AX ((!rain & (q1 = EL | q1 = B | q1 = EU)) -> u1)) & (!u1 -> AX ((!rain & (q1 = EL | q1 = B | q1 = EU)) -> !u1))) & ((u2 -> AX ((!rain & (q2 = EL | q2 = B | q2 = EU)) -> u2)) & (!u2 -> AX ((!rain & (q2 = EL | q2 = B | q2 = EU)) -> !u2))))
+-- P5 pump rule
+CTLSPEC AG (p <-> (u1 | u2))
+-- P6 no lock-in
+CTLSPEC AG ((EF u1 & EF !u1) & (EF u2 & EF !u2))

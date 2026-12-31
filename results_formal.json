@@ -1,0 +1,977 @@
+{
+ "A1_cost": [
+  {
+   "crop": "cotton",
+   "m": 1,
+   "states": 2,
+   "transitions": 20,
+   "violations": [],
+   "time_s": 0.0,
+   "peak_MiB": 0.01
+  },
+  {
+   "crop": "cotton",
+   "m": 2,
+   "states": 4,
+   "transitions": 200,
+   "violations": [],
+   "time_s": 0.001,
+   "peak_MiB": 0.03
+  },
+  {
+   "crop": "cotton",
+   "m": 3,
+   "states": 8,
+   "transitions": 2000,
+   "violations": [],
+   "time_s": 0.014,
+   "peak_MiB": 0.02
+  },
+  {
+   "crop": "cotton",
+   "m": 4,
+   "states": 16,
+   "transitions": 20000,
+   "violations": [],
+   "time_s": 0.164,
+   "peak_MiB": 0.09
+  },
+  {
+   "crop": "cotton",
+   "m": 5,
+   "states": 32,
+   "transitions": 200000,
+   "violations": [],
+   "time_s": 1.942,
+   "peak_MiB": 0.68
+  },
+  {
+   "crop": "cotton",
+   "m": 6,
+   "states": 64,
+   "transitions": 2000000,
+   "violations": [],
+   "time_s": 24.808,
+   "peak_MiB": 3.64
+  },
+  {
+   "crop": "vegetables",
+   "m": 1,
+   "states": 2,
+   "transitions": 20,
+   "violations": [],
+   "time_s": 0.0,
+   "peak_MiB": NaN
+  },
+  {
+   "crop": "vegetables",
+   "m": 2,
+   "states": 4,
+   "transitions": 200,
+   "violations": [],
+   "time_s": 0.001,
+   "peak_MiB": NaN
+  },
+  {
+   "crop": "vegetables",
+   "m": 3,
+   "states": 8,
+   "transitions": 2000,
+   "violations": [],
+   "time_s": 0.02,
+   "peak_MiB": NaN
+  },
+  {
+   "crop": "vegetables",
+   "m": 4,
+   "states": 16,
+   "transitions": 20000,
+   "violations": [],
+   "time_s": 0.191,
+   "peak_MiB": NaN
+  },
+  {
+   "crop": "vegetables",
+   "m": 5,
+   "states": 32,
+   "transitions": 200000,
+   "violations": [],
+   "time_s": 2.369,
+   "peak_MiB": NaN
+  },
+  {
+   "crop": "vegetables",
+   "m": 6,
+   "states": 64,
+   "transitions": 2000000,
+   "violations": [],
+   "time_s": 28.676,
+   "peak_MiB": NaN
+  },
+  {
+   "crop": "orchard",
+   "m": 1,
+   "states": 2,
+   "transitions": 20,
+   "violations": [],
+   "time_s": 0.0,
+   "peak_MiB": NaN
+  },
+  {
+   "crop": "orchard",
+   "m": 2,
+   "states": 4,
+   "transitions": 200,
+   "violations": [],
+   "time_s": 0.001,
+   "peak_MiB": NaN
+  },
+  {
+   "crop": "orchard",
+   "m": 3,
+   "states": 8,
+   "transitions": 2000,
+   "violations": [],
+   "time_s": 0.016,
+   "peak_MiB": NaN
+  },
+  {
+   "crop": "orchard",
+   "m": 4,
+   "states": 16,
+   "transitions": 20000,
+   "violations": [],
+   "time_s": 0.192,
+   "peak_MiB": NaN
+  },
+  {
+   "crop": "orchard",
+   "m": 5,
+   "states": 32,
+   "transitions": 200000,
+   "violations": [],
+   "time_s": 2.353,
+   "peak_MiB": NaN
+  },
+  {
+   "crop": "orchard",
+   "m": 6,
+   "states": 64,
+   "transitions": 2000000,
+   "violations": [],
+   "time_s": 27.897,
+   "peak_MiB": NaN
+  }
+ ],
+ "A2_ctl": [
+  {
+   "crop": "cotton",
+   "m": 1,
+   "kripke_states": 20,
+   "holds": {
+    "P1": true,
+    "P2": true,
+    "P3": true,
+    "P4": true,
+    "P5": true,
+    "P6": true
+   },
+   "time_s": 0.01
+  },
+  {
+   "crop": "cotton",
+   "m": 2,
+   "kripke_states": 200,
+   "holds": {
+    "P1": true,
+    "P2": true,
+    "P3": true,
+    "P4": true,
+    "P5": true,
+    "P6": true
+   },
+   "time_s": 0.001
+  },
+  {
+   "crop": "cotton",
+   "m": 3,
+   "kripke_states": 2000,
+   "holds": {
+    "P1": true,
+    "P2": true,
+    "P3": true,
+    "P4": true,
+    "P5": true,
+    "P6": true
+   },
+   "time_s": 0.003
+  },
+  {
+   "crop": "cotton",
+   "m": 4,
+   "kripke_states": 20000,
+   "holds": {
+    "P1": true,
+    "P2": true,
+    "P3": true,
+    "P4": true,
+    "P5": true,
+    "P6": true
+   },
+   "time_s": 0.016
+  },
+  {
+   "crop": "cotton",
+   "m": 5,
+   "kripke_states": 200000,
+   "holds": {
+    "P1": true,
+    "P2": true,
+    "P3": true,
+    "P4": true,
+    "P5": true,
+    "P6": true
+   },
+   "time_s": 0.137
+  },
+  {
+   "crop": "cotton",
+   "m": 6,
+   "kripke_states": 2000000,
+   "holds": {
+    "P1": true,
+    "P2": true,
+    "P3": true,
+    "P4": true,
+    "P5": true,
+    "P6": true
+   },
+   "time_s": 1.793
+  },
+  {
+   "crop": "vegetables",
+   "m": 1,
+   "kripke_states": 20,
+   "holds": {
+    "P1": true,
+    "P2": true,
+    "P3": true,
+    "P4": true,
+    "P5": true,
+    "P6": true
+   },
+   "time_s": 0.004
+  },
+  {
+   "crop": "vegetables",
+   "m": 2,
+   "kripke_states": 200,
+   "holds": {
+    "P1": true,
+    "P2": true,
+    "P3": true,
+    "P4": true,
+    "P5": true,
+    "P6": true
+   },
+   "time_s": 0.002
+  },
+  {
+   "crop": "vegetables",
+   "m": 3,
+   "kripke_states": 2000,
+   "holds": {
+    "P1": true,
+    "P2": true,
+    "P3": true,
+    "P4": true,
+    "P5": true,
+    "P6": true
+   },
+   "time_s": 0.003
+  },
+  {
+   "crop": "vegetables",
+   "m": 4,
+   "kripke_states": 20000,
+   "holds": {
+    "P1": true,
+    "P2": true,
+    "P3": true,
+    "P4": true,
+    "P5": true,
+    "P6": true
+   },
+   "time_s": 0.015
+  },
+  {
+   "crop": "vegetables",
+   "m": 5,
+   "kripke_states": 200000,
+   "holds": {
+    "P1": true,
+    "P2": true,
+    "P3": true,
+    "P4": true,
+    "P5": true,
+    "P6": true
+   },
+   "time_s": 0.169
+  },
+  {
+   "crop": "vegetables",
+   "m": 6,
+   "kripke_states": 2000000,
+   "holds": {
+    "P1": true,
+    "P2": true,
+    "P3": true,
+    "P4": true,
+    "P5": true,
+    "P6": true
+   },
+   "time_s": 1.883
+  },
+  {
+   "crop": "orchard",
+   "m": 1,
+   "kripke_states": 20,
+   "holds": {
+    "P1": true,
+    "P2": true,
+    "P3": true,
+    "P4": true,
+    "P5": true,
+    "P6": true
+   },
+   "time_s": 0.002
+  },
+  {
+   "crop": "orchard",
+   "m": 2,
+   "kripke_states": 200,
+   "holds": {
+    "P1": true,
+    "P2": true,
+    "P3": true,
+    "P4": true,
+    "P5": true,
+    "P6": true
+   },
+   "time_s": 0.001
+  },
+  {
+   "crop": "orchard",
+   "m": 3,
+   "kripke_states": 2000,
+   "holds": {
+    "P1": true,
+    "P2": true,
+    "P3": true,
+    "P4": true,
+    "P5": true,
+    "P6": true
+   },
+   "time_s": 0.003
+  },
+  {
+   "crop": "orchard",
+   "m": 4,
+   "kripke_states": 20000,
+   "holds": {
+    "P1": true,
+    "P2": true,
+    "P3": true,
+    "P4": true,
+    "P5": true,
+    "P6": true
+   },
+   "time_s": 0.013
+  },
+  {
+   "crop": "orchard",
+   "m": 5,
+   "kripke_states": 200000,
+   "holds": {
+    "P1": true,
+    "P2": true,
+    "P3": true,
+    "P4": true,
+    "P5": true,
+    "P6": true
+   },
+   "time_s": 0.121
+  },
+  {
+   "crop": "orchard",
+   "m": 6,
+   "kripke_states": 2000000,
+   "holds": {
+    "P1": true,
+    "P2": true,
+    "P3": true,
+    "P4": true,
+    "P5": true,
+    "P6": true
+   },
+   "time_s": 1.916
+  }
+ ],
+ "A2_agree": [
+  {
+   "key": "M1",
+   "bfs": [
+    "P4"
+   ],
+   "ctl": [
+    "P4"
+   ],
+   "agree": true
+  },
+  {
+   "key": "M2",
+   "bfs": [
+    "P4"
+   ],
+   "ctl": [
+    "P4"
+   ],
+   "agree": true
+  },
+  {
+   "key": "M3",
+   "bfs": [
+    "P4"
+   ],
+   "ctl": [
+    "P4"
+   ],
+   "agree": true
+  },
+  {
+   "key": "M4",
+   "bfs": [
+    "P1"
+   ],
+   "ctl": [
+    "P1"
+   ],
+   "agree": true
+  },
+  {
+   "key": "M5",
+   "bfs": [
+    "P1"
+   ],
+   "ctl": [
+    "P1"
+   ],
+   "agree": true
+  },
+  {
+   "key": "M6",
+   "bfs": [
+    "P1",
+    "P2",
+    "P4"
+   ],
+   "ctl": [
+    "P1",
+    "P2",
+    "P4"
+   ],
+   "agree": true
+  },
+  {
+   "key": "M7",
+   "bfs": [
+    "P4"
+   ],
+   "ctl": [
+    "P4"
+   ],
+   "agree": true
+  },
+  {
+   "key": "M8",
+   "bfs": [
+    "P4"
+   ],
+   "ctl": [
+    "P4"
+   ],
+   "agree": true
+  },
+  {
+   "key": "M9",
+   "bfs": [
+    "P4"
+   ],
+   "ctl": [
+    "P4"
+   ],
+   "agree": true
+  },
+  {
+   "key": "M10",
+   "bfs": [
+    "P4"
+   ],
+   "ctl": [
+    "P4"
+   ],
+   "agree": true
+  },
+  {
+   "key": "M11",
+   "bfs": [
+    "P2",
+    "P6"
+   ],
+   "ctl": [
+    "P2",
+    "P6"
+   ],
+   "agree": true
+  },
+  {
+   "key": "M12",
+   "bfs": [
+    "P2",
+    "P6"
+   ],
+   "ctl": [
+    "P2",
+    "P6"
+   ],
+   "agree": true
+  },
+  {
+   "key": "M13",
+   "bfs": [
+    "P4"
+   ],
+   "ctl": [
+    "P4"
+   ],
+   "agree": true
+  },
+  {
+   "key": "M14",
+   "bfs": [],
+   "ctl": [],
+   "agree": true
+  },
+  {
+   "key": "M15",
+   "bfs": [
+    "P4"
+   ],
+   "ctl": [
+    "P4"
+   ],
+   "agree": true
+  },
+  {
+   "key": "M16",
+   "bfs": [
+    "P4"
+   ],
+   "ctl": [
+    "P4"
+   ],
+   "agree": true
+  },
+  {
+   "key": "M17",
+   "bfs": [
+    "P3"
+   ],
+   "ctl": [
+    "P3"
+   ],
+   "agree": true
+  },
+  {
+   "key": "M18",
+   "bfs": [
+    "P4"
+   ],
+   "ctl": [
+    "P4"
+   ],
+   "agree": true
+  },
+  {
+   "key": "M19",
+   "bfs": [],
+   "ctl": [],
+   "agree": true
+  },
+  {
+   "key": "M20",
+   "bfs": [
+    "P5"
+   ],
+   "ctl": [
+    "P5"
+   ],
+   "agree": true
+  },
+  {
+   "key": "M21",
+   "bfs": [
+    "P5"
+   ],
+   "ctl": [
+    "P5"
+   ],
+   "agree": true
+  },
+  {
+   "key": "M23",
+   "bfs": [
+    "P4"
+   ],
+   "ctl": [
+    "P4"
+   ],
+   "agree": true
+  }
+ ],
+ "A4_cex": [
+  {
+   "key": "M1",
+   "name": "Hold branch removed (single threshold)",
+   "prop": "P4",
+   "steps": [
+    {
+     "regions": [
+      "L",
+      "L"
+     ],
+     "rain": 0,
+     "u_before": [
+      0,
+      0
+     ],
+     "u_after": [
+      1,
+      1
+     ],
+     "pump": 1
+    },
+    {
+     "regions": [
+      "L",
+      "EL"
+     ],
+     "rain": 0,
+     "u_before": [
+      1,
+      1
+     ],
+     "u_after": [
+      1,
+      0
+     ],
+     "pump": 1
+    }
+   ]
+  },
+  {
+   "key": "M5",
+   "name": "Rain checked after the lower threshold",
+   "prop": "P1",
+   "steps": [
+    {
+     "regions": [
+      "L",
+      "L"
+     ],
+     "rain": 1,
+     "u_before": [
+      0,
+      0
+     ],
+     "u_after": [
+      1,
+      1
+     ],
+     "pump": 1
+    }
+   ]
+  },
+  {
+   "key": "M9",
+   "name": "Thresholds swapped (θL = 85, θU = 65)",
+   "prop": "P4",
+   "steps": [
+    {
+     "regions": [
+      "L",
+      "EL"
+     ],
+     "rain": 0,
+     "u_before": [
+      0,
+      0
+     ],
+     "u_after": [
+      1,
+      1
+     ],
+     "pump": 1
+    }
+   ]
+  },
+  {
+   "key": "M12",
+   "name": "θL shifted −1 pp",
+   "prop": "P2",
+   "steps": [
+    {
+     "regions": [
+      "L",
+      "L"
+     ],
+     "rain": 0,
+     "u_before": [
+      0,
+      0
+     ],
+     "u_after": [
+      0,
+      0
+     ],
+     "pump": 0
+    }
+   ]
+  },
+  {
+   "key": "M17",
+   "name": "θU shifted +1 pp",
+   "prop": "P3",
+   "steps": [
+    {
+     "regions": [
+      "L",
+      "L"
+     ],
+     "rain": 0,
+     "u_before": [
+      0,
+      0
+     ],
+     "u_after": [
+      1,
+      1
+     ],
+     "pump": 1
+    },
+    {
+     "regions": [
+      "L",
+      "U"
+     ],
+     "rain": 0,
+     "u_before": [
+      1,
+      1
+     ],
+     "u_after": [
+      1,
+      1
+     ],
+     "pump": 1
+    }
+   ]
+  },
+  {
+   "key": "M20",
+   "name": "Pump rule AND instead of OR",
+   "prop": "P5",
+   "steps": [
+    {
+     "regions": [
+      "L",
+      "EL"
+     ],
+     "rain": 0,
+     "u_before": [
+      0,
+      0
+     ],
+     "u_after": [
+      1,
+      0
+     ],
+     "pump": 0
+    }
+   ]
+  }
+ ],
+ "A5": {
+  "coverage": {
+   "sim": [
+    9,
+    12
+   ],
+   "field": [
+    14,
+    15
+   ],
+   "all": [
+    23,
+    27
+   ]
+  },
+  "bracket": [
+   [
+    "13 May 12:30",
+    "band",
+    {
+     "prev_state": 1,
+     "dt_h": 1.17,
+     "bracket_ok": true,
+     "consistent": true
+    }
+   ],
+   [
+    "13 May 13:40",
+    "determined",
+    null
+   ],
+   [
+    "14 May 12:00",
+    "band",
+    {
+     "prev_state": 0,
+     "dt_h": 22.33,
+     "bracket_ok": true,
+     "consistent": true
+    }
+   ],
+   [
+    "14 May 14:00",
+    "band",
+    {
+     "prev_state": 0,
+     "dt_h": 2,
+     "bracket_ok": true,
+     "consistent": true
+    }
+   ],
+   [
+    "14 May 16:00",
+    "band",
+    {
+     "prev_state": 0,
+     "dt_h": 2,
+     "bracket_ok": true,
+     "consistent": true
+    }
+   ],
+   [
+    "15 May 12:00",
+    "determined",
+    null
+   ],
+   [
+    "15 May 14:00",
+    "band",
+    {
+     "prev_state": 1,
+     "dt_h": 2,
+     "bracket_ok": true,
+     "consistent": true
+    }
+   ],
+   [
+    "15 May 16:00",
+    "determined",
+    null
+   ],
+   [
+    "16 May 12:00",
+    "band",
+    {
+     "prev_state": 0,
+     "dt_h": 20,
+     "bracket_ok": true,
+     "consistent": true
+    }
+   ],
+   [
+    "16 May 14:00",
+    "band",
+    {
+     "prev_state": 0,
+     "dt_h": 2,
+     "bracket_ok": true,
+     "consistent": true
+    }
+   ],
+   [
+    "16 May 16:00",
+    "band",
+    {
+     "prev_state": 0,
+     "dt_h": 2,
+     "bracket_ok": true,
+     "consistent": true
+    }
+   ],
+   [
+    "26 May 16:00",
+    "determined",
+    null
+   ],
+   [
+    "26 May 18:00",
+    "determined",
+    null
+   ],
+   [
+    "26 May 19:00",
+    "determined",
+    null
+   ]
+  ],
+  "dq": {
+   "completeness_time": 0.24921793534932224,
+   "n_gaps": 1,
+   "longest_gap_h": 240.0,
+   "validity": 1.0,
+   "uniqueness": 1.0,
+   "temporal_consistency": 1.0,
+   "plausibility": 0.8461538461538461,
+   "n_intervals": 13,
+   "freshness_median_h": 2.0,
+   "freshness_share_le_tau": 0.9285714285714286,
+   "decision_consistency": [
+    14,
+    14
+   ],
+   "configuration": {
+    "cotton": [
+     14,
+     14
+    ],
+    "vegetables": [
+     13,
+     14
+    ],
+    "orchard": [
+     13,
+     14
+    ]
+   },
+   "sim_spread_pp": 21.599999999999998,
+   "response_consistency": [
+    "11",
+    11
+   ]
+  }
+ }
+}

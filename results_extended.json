@@ -1,0 +1,864 @@
+{
+ "scaling": [
+  [
+   "cotton",
+   1,
+   2,
+   20,
+   [],
+   0.0
+  ],
+  [
+   "cotton",
+   2,
+   4,
+   200,
+   [],
+   0.0
+  ],
+  [
+   "cotton",
+   3,
+   8,
+   2000,
+   [],
+   0.0
+  ],
+  [
+   "cotton",
+   4,
+   16,
+   20000,
+   [],
+   0.15
+  ],
+  [
+   "cotton",
+   5,
+   32,
+   200000,
+   [],
+   2.03
+  ],
+  [
+   "cotton",
+   6,
+   64,
+   2000000,
+   [],
+   30.02
+  ],
+  [
+   "vegetables",
+   1,
+   2,
+   20,
+   [],
+   0.0
+  ],
+  [
+   "vegetables",
+   2,
+   4,
+   200,
+   [],
+   0.0
+  ],
+  [
+   "vegetables",
+   3,
+   8,
+   2000,
+   [],
+   0.02
+  ],
+  [
+   "vegetables",
+   4,
+   16,
+   20000,
+   [],
+   0.16
+  ],
+  [
+   "vegetables",
+   5,
+   32,
+   200000,
+   [],
+   1.79
+  ],
+  [
+   "vegetables",
+   6,
+   64,
+   2000000,
+   [],
+   22.84
+  ],
+  [
+   "orchard",
+   1,
+   2,
+   20,
+   [],
+   0.0
+  ],
+  [
+   "orchard",
+   2,
+   4,
+   200,
+   [],
+   0.0
+  ],
+  [
+   "orchard",
+   3,
+   8,
+   2000,
+   [],
+   0.03
+  ],
+  [
+   "orchard",
+   4,
+   16,
+   20000,
+   [],
+   0.16
+  ],
+  [
+   "orchard",
+   5,
+   32,
+   200000,
+   [],
+   2.27
+  ],
+  [
+   "orchard",
+   6,
+   64,
+   2000000,
+   [],
+   39.35
+  ]
+ ],
+ "mutants": [
+  {
+   "key": "M1",
+   "cls": "branch",
+   "name": "Hold branch removed (single threshold)",
+   "mc": true,
+   "grid": true,
+   "csim": false,
+   "cfield": true,
+   "mcs": "P4",
+   "gs": "201",
+   "css": "9/9",
+   "cfs": "12/14"
+  },
+  {
+   "key": "M2",
+   "cls": "operator",
+   "name": "Lower boundary non-strict (≤ θL opens)",
+   "mc": true,
+   "grid": true,
+   "csim": false,
+   "cfield": false,
+   "mcs": "P4",
+   "gs": "1",
+   "css": "9/9",
+   "cfs": "14/14"
+  },
+  {
+   "key": "M3",
+   "cls": "operator",
+   "name": "Upper boundary non-strict (≥ θU closes)",
+   "mc": true,
+   "grid": true,
+   "csim": false,
+   "cfield": false,
+   "mcs": "P4",
+   "gs": "1",
+   "css": "9/9",
+   "cfs": "14/14"
+  },
+  {
+   "key": "M4",
+   "cls": "rain",
+   "name": "Rain override missing",
+   "mc": true,
+   "grid": true,
+   "csim": true,
+   "cfield": true,
+   "mcs": "P1",
+   "gs": "1501",
+   "css": "6/9",
+   "cfs": "12/14"
+  },
+  {
+   "key": "M5",
+   "cls": "rain",
+   "name": "Rain checked after the lower threshold",
+   "mc": true,
+   "grid": true,
+   "csim": true,
+   "cfield": true,
+   "mcs": "P1",
+   "gs": "1300",
+   "css": "6/9",
+   "cfs": "13/14"
+  },
+  {
+   "key": "M6",
+   "cls": "rain",
+   "name": "Rain flag polarity inverted",
+   "mc": true,
+   "grid": true,
+   "csim": true,
+   "cfield": true,
+   "mcs": "P1, P2, P4",
+   "gs": "3002",
+   "css": "2/9",
+   "cfs": "10/14"
+  },
+  {
+   "key": "M7",
+   "cls": "branch",
+   "name": "Band state forced closed (no hold)",
+   "mc": true,
+   "grid": true,
+   "csim": false,
+   "cfield": true,
+   "mcs": "P4",
+   "gs": "201",
+   "css": "9/9",
+   "cfs": "12/14"
+  },
+  {
+   "key": "M8",
+   "cls": "branch",
+   "name": "Band state forced open (no hold)",
+   "mc": true,
+   "grid": true,
+   "csim": false,
+   "cfield": true,
+   "mcs": "P4",
+   "gs": "201",
+   "css": "9/9",
+   "cfs": "12/14"
+  },
+  {
+   "key": "M9",
+   "cls": "threshold",
+   "name": "Thresholds swapped (θL = 85, θU = 65)",
+   "mc": true,
+   "grid": true,
+   "csim": false,
+   "cfield": true,
+   "mcs": "P4",
+   "gs": "201",
+   "css": "9/9",
+   "cfs": "12/14"
+  },
+  {
+   "key": "M10",
+   "cls": "threshold",
+   "name": "Vegetable thresholds (70/85) on cotton",
+   "mc": true,
+   "grid": true,
+   "csim": false,
+   "cfield": true,
+   "mcs": "P4",
+   "gs": "50",
+   "css": "9/9",
+   "cfs": "13/14"
+  },
+  {
+   "key": "M11",
+   "cls": "threshold",
+   "name": "Orchard thresholds (60/85) on cotton",
+   "mc": true,
+   "grid": true,
+   "csim": false,
+   "cfield": true,
+   "mcs": "P2, P6",
+   "gs": "50",
+   "css": "9/9",
+   "cfs": "13/14"
+  },
+  {
+   "key": "M12",
+   "cls": "threshold",
+   "name": "θL shifted −1 pp",
+   "mc": true,
+   "grid": true,
+   "csim": false,
+   "cfield": false,
+   "mcs": "P2, P6",
+   "gs": "10",
+   "css": "9/9",
+   "cfs": "14/14"
+  },
+  {
+   "key": "M13",
+   "cls": "threshold",
+   "name": "θL shifted +1 pp",
+   "mc": true,
+   "grid": true,
+   "csim": false,
+   "cfield": false,
+   "mcs": "P4",
+   "gs": "10",
+   "css": "9/9",
+   "cfs": "14/14"
+  },
+  {
+   "key": "M14",
+   "cls": "threshold",
+   "name": "θL shifted −0.5 pp",
+   "mc": false,
+   "grid": true,
+   "csim": false,
+   "cfield": false,
+   "mcs": "none",
+   "gs": "5",
+   "css": "9/9",
+   "cfs": "14/14"
+  },
+  {
+   "key": "M15",
+   "cls": "threshold",
+   "name": "θL shifted +0.5 pp",
+   "mc": true,
+   "grid": true,
+   "csim": false,
+   "cfield": false,
+   "mcs": "P4",
+   "gs": "5",
+   "css": "9/9",
+   "cfs": "14/14"
+  },
+  {
+   "key": "M16",
+   "cls": "threshold",
+   "name": "θU shifted −1 pp",
+   "mc": true,
+   "grid": true,
+   "csim": false,
+   "cfield": false,
+   "mcs": "P4",
+   "gs": "10",
+   "css": "9/9",
+   "cfs": "14/14"
+  },
+  {
+   "key": "M17",
+   "cls": "threshold",
+   "name": "θU shifted +1 pp",
+   "mc": true,
+   "grid": true,
+   "csim": false,
+   "cfield": true,
+   "mcs": "P3",
+   "gs": "10",
+   "css": "9/9",
+   "cfs": "13/14"
+  },
+  {
+   "key": "M18",
+   "cls": "threshold",
+   "name": "θU shifted −0.5 pp",
+   "mc": true,
+   "grid": true,
+   "csim": false,
+   "cfield": false,
+   "mcs": "P4",
+   "gs": "5",
+   "css": "9/9",
+   "cfs": "14/14"
+  },
+  {
+   "key": "M19",
+   "cls": "threshold",
+   "name": "θU shifted +0.5 pp",
+   "mc": false,
+   "grid": true,
+   "csim": false,
+   "cfield": true,
+   "mcs": "none",
+   "gs": "5",
+   "css": "9/9",
+   "cfs": "13/14"
+  },
+  {
+   "key": "M20",
+   "cls": "pump",
+   "name": "Pump rule AND instead of OR",
+   "mc": true,
+   "grid": false,
+   "csim": false,
+   "cfield": false,
+   "mcs": "P5",
+   "gs": "n/a",
+   "css": "n/a (1 zone)",
+   "cfs": "n/a (1 zone)"
+  },
+  {
+   "key": "M21",
+   "cls": "pump",
+   "name": "Pump follows zone 1 only",
+   "mc": true,
+   "grid": false,
+   "csim": false,
+   "cfield": false,
+   "mcs": "P5",
+   "gs": "n/a",
+   "css": "n/a (1 zone)",
+   "cfs": "n/a (1 zone)"
+  },
+  {
+   "key": "M22",
+   "cls": "logging",
+   "name": "Record written before the decision",
+   "mc": false,
+   "grid": false,
+   "csim": false,
+   "cfield": true,
+   "mcs": "not modelled",
+   "gs": "not modelled",
+   "css": "n/a",
+   "cfs": "8/14"
+  },
+  {
+   "key": "M23",
+   "cls": "logging",
+   "name": "Previous state not restored (u_{k−1} := 0 each cycle)",
+   "mc": true,
+   "grid": true,
+   "csim": false,
+   "cfield": true,
+   "mcs": "P4",
+   "gs": "201",
+   "css": "n/a",
+   "cfs": "12/14"
+  }
+ ],
+ "scores": {
+  "MC (abstraction)": 20,
+  "MC + grid (static)": 22,
+  "C, simulation log": 3,
+  "C, field log": 13,
+  "C, both logs": 13,
+  "Combined (all checks)": 23
+ },
+ "per_class": {
+  "branch": {
+   "n": 3,
+   "static": 3,
+   "log": 3,
+   "comb": 3
+  },
+  "operator": {
+   "n": 2,
+   "static": 2,
+   "log": 0,
+   "comb": 2
+  },
+  "rain": {
+   "n": 3,
+   "static": 3,
+   "log": 3,
+   "comb": 3
+  },
+  "threshold": {
+   "n": 11,
+   "static": 11,
+   "log": 5,
+   "comb": 11
+  },
+  "pump": {
+   "n": 2,
+   "static": 2,
+   "log": 0,
+   "comb": 2
+  },
+  "logging": {
+   "n": 2,
+   "static": 1,
+   "log": 2,
+   "comb": 2
+  }
+ },
+ "closed_loop_base": {
+  "S1: single sensor, single threshold": {
+   "starts_per_day": [
+    34.861,
+    23.198333333333334,
+    52.93416666666666
+   ],
+   "pump_h_per_day": [
+    3.789236111111113,
+    2.1409722222222456,
+    7.389027777778034
+   ],
+   "pump_h_rain": [
+    0.09104166666666666,
+    0.0,
+    0.33541666666666475
+   ],
+   "pct_below": [
+    1.8471643518518641,
+    0.0,
+    16.38136574074041
+   ],
+   "pct_above": [
+    7.718750000000093,
+    0.0,
+    48.67418981481313
+   ]
+  },
+  "S2: single sensor, hysteresis + rain": {
+   "starts_per_day": [
+    1.0318333333333334,
+    0.8333333333333334,
+    1.2
+   ],
+   "pump_h_per_day": [
+    3.906347222222231,
+    2.1277083333333575,
+    8.496111111111492
+   ],
+   "pump_h_rain": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "pct_below": [
+    6.3105034722222175,
+    0.0,
+    41.32175925925954
+   ],
+   "pct_above": [
+    16.03767361111109,
+    0.345775462962963,
+    52.521990740738424
+   ]
+  },
+  "S3: zone mean, single threshold + rain": {
+   "starts_per_day": [
+    36.135083333333334,
+    24.2625,
+    52.86833333333333
+   ],
+   "pump_h_per_day": [
+    3.746486111111111,
+    2.1163888888889124,
+    7.204513888889124
+   ],
+   "pump_h_rain": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "pct_below": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "pct_above": [
+    5.245862268518518,
+    0.12673611111111116,
+    14.39525462962941
+   ]
+  },
+  "S4: zone mean, hysteresis, no rain override": {
+   "starts_per_day": [
+    0.97125,
+    0.8,
+    1.1666666666666667
+   ],
+   "pump_h_per_day": [
+    3.9217847222222337,
+    2.1409722222222456,
+    8.49375000000038
+   ],
+   "pump_h_rain": [
+    0.48999999999999994,
+    0.0,
+    2.256249999999994
+   ],
+   "pct_below": [
+    3.064872685185179,
+    0.0,
+    16.89004629629594
+   ],
+   "pct_above": [
+    13.028993055555613,
+    1.2115162037037028,
+    41.40711805555581
+   ]
+  },
+  "S5: proposed (zone mean, hysteresis + rain)": {
+   "starts_per_day": [
+    0.9735,
+    0.8,
+    1.1666666666666667
+   ],
+   "pump_h_per_day": [
+    3.9147152777777894,
+    2.124722222222246,
+    8.512708333333718
+   ],
+   "pump_h_rain": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "pct_below": [
+    3.065972222222216,
+    0.0,
+    16.892361111110752
+   ],
+   "pct_above": [
+    12.776996527777824,
+    0.9924768518518509,
+    40.982638888889255
+   ]
+  }
+ },
+ "paired": {
+  "S1: single sensor, single threshold": {
+   "starts_per_day": [
+    34.861,
+    0.9735,
+    97.20748113938211
+   ],
+   "pump_h_per_day": [
+    3.789236111111113,
+    3.9147152777777894,
+    -3.3114633922846854
+   ],
+   "pump_h_rain": [
+    0.09104166666666666,
+    0.0,
+    100.0
+   ],
+   "pct_below": [
+    1.8471643518518641,
+    3.065972222222216,
+    -65.98264356652635
+   ],
+   "pct_above": [
+    7.718750000000093,
+    12.776996527777824,
+    -65.5319388214111
+   ]
+  },
+  "S2: single sensor, hysteresis + rain": {
+   "starts_per_day": [
+    1.0318333333333334,
+    0.9735,
+    5.653367791956066
+   ],
+   "pump_h_per_day": [
+    3.906347222222231,
+    3.9147152777777894,
+    -0.21421689060190385
+   ],
+   "pump_h_rain": [
+    0.0,
+    0.0,
+    null
+   ],
+   "pct_below": [
+    6.3105034722222175,
+    3.065972222222216,
+    51.414776400676836
+   ],
+   "pct_above": [
+    16.03767361111109,
+    12.776996527777824,
+    20.331359537546827
+   ]
+  },
+  "S3: zone mean, single threshold + rain": {
+   "starts_per_day": [
+    36.135083333333334,
+    0.9735,
+    97.30594228600552
+   ],
+   "pump_h_per_day": [
+    3.746486111111111,
+    3.9147152777777894,
+    -4.490318706047091
+   ],
+   "pump_h_rain": [
+    0.0,
+    0.0,
+    null
+   ],
+   "pct_below": [
+    0.0,
+    3.065972222222216,
+    null
+   ],
+   "pct_above": [
+    5.245862268518518,
+    12.776996527777824,
+    -143.563324269018
+   ]
+  },
+  "S4: zone mean, hysteresis, no rain override": {
+   "starts_per_day": [
+    0.97125,
+    0.9735,
+    -0.23166023166024044
+   ],
+   "pump_h_per_day": [
+    3.9217847222222337,
+    3.9147152777777894,
+    0.18026090020664193
+   ],
+   "pump_h_rain": [
+    0.48999999999999994,
+    0.0,
+    100.0
+   ],
+   "pct_below": [
+    3.064872685185179,
+    3.065972222222216,
+    -0.0358754555238757
+   ],
+   "pct_above": [
+    13.028993055555613,
+    12.776996527777824,
+    1.934121283995445
+   ]
+  }
+ },
+ "sensitivity": [
+  [
+   0.0,
+   0.5,
+   37.4605,
+   0.9473333333333335,
+   5.297858796296308,
+   7.280381944444459,
+   0.06541666666666666,
+   0.0
+  ],
+  [
+   0.0,
+   1.0,
+   36.26883333333333,
+   0.9671666666666667,
+   5.500636574074088,
+   7.040509259259277,
+   0.09416666666666666,
+   0.0
+  ],
+  [
+   0.0,
+   2.0,
+   36.3545,
+   1.0175,
+   5.878877314814829,
+   6.7717013888889035,
+   0.14583333333333334,
+   0.0
+  ],
+  [
+   2.5,
+   0.5,
+   37.41583333333333,
+   0.9480000000000001,
+   5.411979166666681,
+   12.551562500000017,
+   0.07083333333333333,
+   0.0
+  ],
+  [
+   2.5,
+   1.0,
+   36.23383333333333,
+   0.9671666666666667,
+   5.595312500000016,
+   11.90983796296296,
+   0.09416666666666666,
+   0.0
+  ],
+  [
+   2.5,
+   2.0,
+   36.36333333333333,
+   1.018,
+   5.979745370370386,
+   10.075925925925924,
+   0.14583333333333331,
+   0.0
+  ],
+  [
+   5.0,
+   0.5,
+   37.426833333333335,
+   0.9493333333333334,
+   7.140856481481491,
+   17.592013888888992,
+   0.07125,
+   0.0
+  ],
+  [
+   5.0,
+   1.0,
+   36.27166666666666,
+   0.9690000000000001,
+   8.286863425925912,
+   17.168807870370472,
+   0.09458333333333332,
+   0.0
+  ],
+  [
+   5.0,
+   2.0,
+   36.39683333333333,
+   1.0188333333333333,
+   10.88304398148136,
+   15.122916666666766,
+   0.14833333333333332,
+   0.0
+  ],
+  [
+   10.0,
+   0.5,
+   37.54066666666667,
+   0.9453333333333335,
+   32.68634259259381,
+   26.660937499999946,
+   0.07541666666666666,
+   0.0
+  ],
+  [
+   10.0,
+   1.0,
+   36.36183333333334,
+   0.9690000000000001,
+   32.07372685185308,
+   26.125405092592487,
+   0.09916666666666667,
+   0.0
+  ],
+  [
+   10.0,
+   2.0,
+   36.51883333333333,
+   1.0245,
+   32.97048611111218,
+   24.812615740740558,
+   0.15666666666666665,
+   0.0
+  ]
+ ]
+}
